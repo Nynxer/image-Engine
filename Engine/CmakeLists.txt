@@ -1,0 +1,13 @@
+# Specify the minimum version of CMake required for this project
+cmake_minimum_required(VERSION 3.10)
+
+# Define the project's name
+project(ImageResizer)
+
+# Set the C++ standard to C++17 for modern features
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Tell CMake to create an executable file named "resize_engine"
+# from our source code file "main.cpp"
+add_executable(resize_engine main.cpp)
